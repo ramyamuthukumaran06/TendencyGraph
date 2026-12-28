@@ -1,8 +1,9 @@
 # TendencyGraph: Interactive E-Commerce Purchasing Tendency & Incremental Community Mining Workbench
 
-[![IEEE Access 2025](https://shields.io)](https://ieee.org)
-[![Core Extension](https://shields.io)](#core-research-advancement-time-decayed-incremental-graph-mining-td-igm)
-[![Execution](https://shields.io)](#key-features)
+[![Base Paper](https://shields.io)](https://ieee.org)
+[![Extension](https://shields.io)](#core-research-advancement-time-decayed-incremental-graph-mining-td-igm)
+[![Runtime](https://shields.io)](#key-features)
+
 
 **TendencyGraph** is an interactive research workbench that reproduces the end-to-end algorithmic pipeline from *"Clients Purchasing Tendency Community Classification in E-Commerce Scenario"* (Li, Yang, & Kao, *IEEE Access*, 2025) and extends **Section IV.A** with **Time-Decayed Incremental Graph Mining (TD-IGM)** to handle real-time seasonal concept drift and evolving user preferences.
 
